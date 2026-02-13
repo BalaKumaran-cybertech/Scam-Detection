@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Scam Detector</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- jsPDF CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>🛡️ AI Scam Analyzer</h1>
+    <p class="subtitle">Advanced Rule-Based Scam & Phishing Detection</p>
+
+    <textarea id="inputText" placeholder="Paste job description or recruiter message here..."></textarea>
+    
+    <div class="button-group">
+        <button class="primary-btn" onclick="analyzeText()">Analyze</button>
+        <button class="pdf-btn hidden" id="downloadBtn" onclick="downloadPDF()">Download PDF</button>
+    </div>
+
+    <div id="result" class="result-card hidden">
+        <h2>Analysis Result</h2>
+
+        <div class="score-section">
+            <div id="scoreValue" class="score-value"></div>
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+            <p id="classification" class="classification"></p>
+        </div>
+
+        <div class="grid">
+            <div>
+                <h3>Engine Contributions</h3>
+                <div id="engineScores"></div>
+            </div>
+
+            <div>
+                <h3>Escalations</h3>
+                <ul id="escalations"></ul>
+            </div>
+        </div>
+
+        <h3>Triggered Categories</h3>
+        <div id="categories"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

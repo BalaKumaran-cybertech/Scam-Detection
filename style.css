@@ -1,0 +1,168 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Animated Gradient Background */
+    background: linear-gradient(-45deg, #667eea, #764ba2, #ff6a88, #ff99ac);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 45px;
+    border-radius: 25px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    transition: 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-3px);
+}
+
+h1 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 32px;
+    background: linear-gradient(90deg, #667eea, #ff6a88);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+/* ✨ BEAUTIFUL TEXTAREA */
+textarea {
+    width: 100%;
+    height: 170px;
+    padding: 18px;
+    border-radius: 18px;
+    border: 2px solid transparent;
+    font-size: 14px;
+    margin-bottom: 25px;
+    resize: none;
+    outline: none;
+
+    background: #f4f7ff;
+    box-shadow: inset 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+textarea:focus {
+    border: 2px solid #764ba2;
+    background: #ffffff;
+    box-shadow: 0 0 15px rgba(118, 75, 162, 0.4);
+}
+
+/* BUTTON GROUP */
+.button-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+button {
+    padding: 13px 28px;
+    border-radius: 40px;
+    border: none;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+/* Primary Button */
+.primary-btn {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    color: white;
+    box-shadow: 0 8px 20px rgba(102,126,234,0.4);
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(102,126,234,0.6);
+}
+
+/* PDF Button */
+.pdf-btn {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    box-shadow: 0 8px 20px rgba(255,81,47,0.4);
+}
+
+.pdf-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(255,81,47,0.6);
+}
+
+/* RESULT CARD */
+.result-card {
+    margin-top: 35px;
+    padding: 30px;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.score-value {
+    font-size: 26px;
+    font-weight: 700;
+    color: #333;
+}
+
+.progress {
+    width: 100%;
+    background: #e0e0e0;
+    border-radius: 40px;
+    height: 28px;
+    margin: 18px 0;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    border-radius: 40px;
+    transition: 0.6s ease;
+}
+
+.classification {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+#engineScores div, 
+#categories div {
+    padding: 6px 0;
+    font-size: 14px;
+}
